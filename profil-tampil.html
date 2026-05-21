@@ -1,0 +1,116 @@
+<!-- <!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Data Profil</title>
+
+	<link rel="stylesheet" href="css/bootstrap-grid.css">
+	<link rel="stylesheet" href="css/styles.css">
+</head>
+
+
+<body>
+
+<section class="project blue">
+	<div class="container">
+		<div class="row">
+			<div class="col-sm">
+				<h1>Data Profil</h1>
+
+				<ul>
+					<li><strong>NIM:</strong> <span id="tampilNim"></span></li>
+					<li><strong>Nama:</strong> <span id="tampilNama"></span></li>
+					<li><strong>Alamat:</strong> <span id="tampilAlamat"></span></li>
+					<li><strong>Hobi:</strong> <span id="tampilHobi"></span></li>
+					<li><strong>Instagram:</strong> <span id="tampilInstagram"></span></li>
+				</ul>
+
+				<a href="profil.html" class="button">Kembali</a>
+
+			</div>
+		</div>
+	</div>
+</section>
+
+<script>
+	document.getElementById("tampilNim").innerText = localStorage.getItem("nim");
+	document.getElementById("tampilNama").innerText = localStorage.getItem("nama");
+	document.getElementById("tampilAlamat").innerText = localStorage.getItem("alamat");
+	document.getElementById("tampilHobi").innerText = localStorage.getItem("hobi");
+	document.getElementById("tampilInstagram").innerText = localStorage.getItem("instagram");
+</script>
+
+</body>
+</html> -->
+
+
+
+<!-- ========================= -->
+<!-- FILE: profil-tampil.html -->
+<!-- ========================= -->
+
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Data Profil</title>
+
+	<link rel="stylesheet" href="css/bootstrap-grid.css">
+	<link rel="stylesheet" href="css/styles.css">
+
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap">
+</head>
+
+<body>
+
+	<section class="project blue">
+
+		<div class="container">
+
+			<div class="row">
+				<div class="col-sm">
+
+					<h1>Data Profil</h1>
+
+					<ul>
+						<li><strong>NIM:</strong> <span id="tampilNim"></span></li>
+						<li><strong>Nama:</strong> <span id="tampilNama"></span></li>
+						<li><strong>Alamat:</strong> <span id="tampilAlamat"></span></li>
+						<li><strong>Hobi:</strong> <span id="tampilHobi"></span></li>
+						<li><strong>Instagram:</strong> <span id="tampilInstagram"></span></li>
+					</ul>
+
+					<br>
+
+					<a href="profil.html" class="button">Kembali</a>
+
+				</div>
+			</div>
+
+		</div>
+
+	</section>
+
+	<script>
+
+		document.getElementById("tampilNim").innerText =
+			localStorage.getItem("nim");
+
+		document.getElementById("tampilNama").innerText =
+			localStorage.getItem("nama");
+
+		document.getElementById("tampilAlamat").innerText =
+			localStorage.getItem("alamat");
+
+		document.getElementById("tampilHobi").innerText =
+			localStorage.getItem("hobi");
+
+		document.getElementById("tampilInstagram").innerText =
+			localStorage.getItem("instagram");
+
+	</script>
+
+</body>
+</html>
